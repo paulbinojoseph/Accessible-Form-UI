@@ -12,7 +12,7 @@ You can view the project by opening the HTML file in your browser or hosting it 
 
 <!-- Example GitHub Pages badge (update with your repo link) -->
 
-[![Visit Website](https://img.shields.io/badge/Visit-Website-blue)](https://your-username.github.io/Accessible-Form-UI/)
+[![Visit Website](https://img.shields.io/badge/Visit-Website-blue)](https://paulbinojoseph.github.io/Accessible-Form-UI/)
 
 ---
 
